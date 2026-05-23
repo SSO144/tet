@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>World Ent.</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Preconnect to external origins early -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://tr.rbxcdn.com" crossorigin>
+    <link rel="dns-prefetch" href="https://tr.rbxcdn.com">
+
+    <!-- Preload partner logos — fetched immediately, before any JS runs -->
+    <link rel="preload" as="image" href="/images/playmistic-logo.webp">
+    <link rel="preload" as="image" href="/images/scale-logo.webp">
+    <link rel="preload" as="image" href="/images/nordic-logo.webp">
+    <link rel="preload" as="image" href="/images/spong-logo.webp">
+    <link rel="preload" as="image" href="/images/aziel-logo.webp">
+
+    <!-- Preload Roblox game thumbnails so they're ready before React renders -->
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-54fff86d0a2fd6f823edd7eab93baf74/512/512/Image/Png/noFilter" fetchpriority="high">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-f5dcea282e94495dce6cc7b26b8fe13d/512/512/Image/Png/noFilter" fetchpriority="high">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-8465286b24a897ac2f6e3253ac9c9e4c/512/512/Image/Png/noFilter" fetchpriority="high">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-fced37d7af6caf0b5ab505cd4d44cd68/512/512/Image/Png/noFilter" fetchpriority="high">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-43095658aa560428861c4c832d20bfdf/512/512/Image/Png/noFilter" fetchpriority="high">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-dd930b4ac39b78759c6acaaeee0f2b27/512/512/Image/Png/noFilter">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-f5dfa00c6825479109efd05d2d70e053/512/512/Image/Png/noFilter">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-e60205afaabd122c3d251326860a5ef4/512/512/Image/Png/noFilter">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-c4c137dcbf8cf1212a55dd7c00cf4e16/512/512/Image/Png/noFilter">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-69f803307016f725ae6f07eba626226b/512/512/Image/Png/noFilter">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-5d4ea12b67d48ef0b4cae3eb98696245/512/512/Image/Png/noFilter">
+    <link rel="preload" as="image" href="https://tr.rbxcdn.com/180DAY-598ea4e12bd1cbd86b6c2a8b19b32d1a/512/512/Image/Png/noFilter">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-DtxgzZV6.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CgXPxqln.css">
+    <style>
+      /* ── Partners section ───────────────────────────────────────── */
+      #we-partners-section {
+        background: #0c0c0e;
+        padding: 72px 0 80px;
+        border-top: 1px solid rgba(255,255,255,0.06);
+        font-family: 'Inter', sans-serif;
+      }
+      #we-partners-section .wp-header {
+        max-width: 1100px;
+        margin: 0 auto 44px;
+        padding: 0 24px;
+      }
+      #we-partners-section .wp-label {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,0.38);
+        margin: 0 0 10px;
+      }
+      #we-partners-section .wp-heading {
+        font-size: clamp(28px, 4vw, 42px);
+        font-weight: 700;
+        color: #ffffff;
+        margin: 0;
+        line-height: 1.15;
+      }
+      #we-partners-section .wp-track-wrap {
+        overflow: hidden;
+        position: relative;
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+        mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+      }
+      #we-partners-section .wp-track {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        width: -webkit-max-content;
+        width: -moz-max-content;
+        width: max-content;
+        will-change: transform;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+      }
+      #we-partners-section .wp-item {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+        padding: 20px 56px;
+        -ms-flex-negative: 0;
+        flex-shrink: 0;
+        border-right: 1px solid rgba(255,255,255,0.06);
+      }
+      #we-partners-section .wp-item img {
+        display: block;
+        height: 44px;
+        width: auto;
+        max-width: 180px;
+        -o-object-fit: contain;
+        object-fit: contain;
+      }
+      #we-partners-section .wp-item img[alt="Nordic Studio"],
+      #we-partners-section .wp-item img[alt="Aziel Games"] {
+        height: 68px;
+        max-width: 200px;
+      }
+      /* Marquee keyframes — scrolls right (logos enter from left, exit right) */
+      @-webkit-keyframes wp-marquee {
+        from { -webkit-transform: translateX(-50%); transform: translateX(-50%); }
+        to   { -webkit-transform: translateX(0);    transform: translateX(0); }
+      }
+      @keyframes wp-marquee {
+        from { transform: translateX(-50%); }
+        to   { transform: translateX(0); }
+      }
+
+      /* ── Roblox logo — 3× hero text size, tight against text ──── */
+      img[src="/images/roblox-logo.png"] {
+        display: block !important;
+        height: 6.75rem !important;
+        width: auto !important;
+        margin: -1.4rem 0 !important;
+      }
+      @media (min-width: 640px) {
+        img[src="/images/roblox-logo.png"] { height: 9rem !important; margin: -1.8rem 0 !important; }
+      }
+      @media (min-width: 768px) {
+        img[src="/images/roblox-logo.png"] { height: 11.25rem !important; margin: -2.2rem 0 !important; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #we-partners-section .wp-track {
+          -webkit-animation-play-state: paused !important;
+          animation-play-state: paused !important;
+        }
+      }
+
+      /* ── Games carousel — GPU compositing fix ───────────────────── */
+      /* The JS rAF loop modifies transform every frame on the inner .flex div.
+         The parent overflow-hidden container clips it on the CPU by default,
+         causing jank. Promoting the parent to a GPU layer makes clipping free. */
+      section#games .overflow-hidden.relative {
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+        will-change: transform;
+      }
+      /* Keep moving strip on its own GPU layer; backface-hidden avoids
+         unnecessary compositing passes on each image-load repaint */
+      section#games .overflow-hidden.relative > div.flex {
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        -webkit-perspective: 1000px;
+        perspective: 1000px;
+      }
+      /* Isolate each card's paint so one image loading doesn't repaint the strip */
+      section#games a.group {
+        contain: layout style;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+      }
+
+      /* ── Splash / loading screen ────────────────────────────────── */
+      #we-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #080809;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        pointer-events: none;
+      }
+      #we-splash.we-splash-out {
+        animation: splashFadeOut 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+      }
+      @keyframes splashFadeOut {
+        0%   { opacity: 1; transform: scale(1); }
+        100% { opacity: 0; transform: scale(1.03); }
+      }
+
+      /* Glow radial behind mascot */
+      #we-splash-glow {
+        position: absolute;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(0, 230, 80, 0.18) 0%, transparent 70%);
+        animation: glowPulse 2s ease-in-out infinite;
+        pointer-events: none;
+        will-change: opacity, transform;
+      }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.7; transform: scale(1);    }
+        50%       { opacity: 1;   transform: scale(1.12); }
+      }
+
+      /* Mascot */
+      #we-splash-mascot {
+        position: relative;
+        z-index: 2;
+        width: clamp(160px, 36vw, 260px);
+        animation: mascotRise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+        will-change: transform, opacity;
+        filter: drop-shadow(0 16px 48px rgba(0, 200, 60, 0.35));
+      }
+      @keyframes mascotRise {
+        0%   { opacity: 0; transform: translateY(60px) scale(0.88); }
+        100% { opacity: 1; transform: translateY(0)    scale(1);    }
+      }
+
+      /* Wordmark */
+      #we-splash-wordmark {
+        position: relative;
+        z-index: 2;
+        margin-top: 24px;
+        text-align: center;
+        animation: wordmarkFade 0.7s 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+        will-change: opacity, transform;
+      }
+      @keyframes wordmarkFade {
+        0%   { opacity: 0; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0);    }
+      }
+      #we-splash-wordmark .wm-title {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(28px, 7vw, 48px);
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        color: #ffffff;
+        line-height: 1;
+        margin: 0;
+      }
+      #we-splash-wordmark .wm-title span {
+        color: #00e652;
+      }
+      #we-splash-wordmark .wm-sub {
+        font-family: 'Inter', sans-serif;
+        font-size: clamp(10px, 2.5vw, 13px);
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,0.38);
+        margin: 8px 0 0;
+      }
+
+      /* Progress bar */
+      #we-splash-bar-wrap {
+        position: relative;
+        z-index: 2;
+        margin-top: 36px;
+        width: clamp(120px, 36vw, 220px);
+        height: 3px;
+        background: rgba(255,255,255,0.08);
+        border-radius: 99px;
+        overflow: hidden;
+        animation: wordmarkFade 0.5s 0.6s both;
+      }
+      #we-splash-bar {
+        height: 100%;
+        width: 0%;
+        border-radius: 99px;
+        background: linear-gradient(90deg, #00e652, #00c4f0);
+        animation: barFill 1.8s 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        will-change: width;
+      }
+      @keyframes barFill {
+        0%   { width: 0%; }
+        60%  { width: 75%; }
+        100% { width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Splash screen (removed by JS after load) -->
+    <div id="we-splash" aria-hidden="true">
+      <div id="we-splash-glow"></div>
+      <img id="we-splash-mascot" src="/images/mascot-splash.webp" alt="" draggable="false" />
+      <div id="we-splash-wordmark">
+        <p class="wm-title">WORLD<span>ENT.</span></p>
+        <p class="wm-sub">World Entertainment</p>
+      </div>
+      <div id="we-splash-bar-wrap">
+        <div id="we-splash-bar"></div>
+      </div>
+    </div>
+
+    <div id="root"></div>
+
+    <script>
+      /* ── Splash dismissal ─────────────────────────────────────── */
+      (function () {
+        var MIN_SHOW = 2400;
+        var start   = Date.now();
+
+        function dismiss() {
+          var el = document.getElementById('we-splash');
+          if (!el) return;
+          var elapsed = Date.now() - start;
+          var delay   = Math.max(0, MIN_SHOW - elapsed);
+          setTimeout(function () {
+            el.classList.add('we-splash-out');
+            setTimeout(function () { el.remove(); }, 750);
+          }, delay);
+        }
+
+        if (document.readyState === 'complete') {
+          dismiss();
+        } else {
+          window.addEventListener('load', dismiss, { once: true });
+        }
+      })();
+    </script>
+
+    <script>
+      /* ── Partners marquee ─────────────────────────────────────── */
+      (function () {
+        var LOGOS = [
+          { src: '/images/playmistic-logo.webp', alt: 'Playmistic'       },
+          { src: '/images/scale-logo.webp',      alt: 'S Street'         },
+          { src: '/images/nordic-logo.webp',     alt: 'Nordic Studio'    },
+          { src: '/images/spong-logo.webp',      alt: 'SpongPlay'        },
+          { src: '/images/aziel-logo.webp',      alt: 'Aziel Games'      }
+        ];
+
+        function logoHTML(logos) {
+          return logos.map(function (l) {
+            return '<div class="wp-item"><img src="' + l.src + '" alt="' + l.alt + '" width="auto" height="44"></div>';
+          }).join('');
+        }
+
+        function buildSection() {
+          var sec = document.createElement('section');
+          sec.id = 'we-partners-section';
+          var track = logoHTML(LOGOS) + logoHTML(LOGOS) + logoHTML(LOGOS) + logoHTML(LOGOS);
+          sec.innerHTML =
+            '<div class="wp-header">' +
+              '<p class="wp-label">Trusted by</p>' +
+              '<h2 class="wp-heading">Our Partners</h2>' +
+            '</div>' +
+            '<div class="wp-track-wrap">' +
+              '<div class="wp-track">' + track + '</div>' +
+            '</div>';
+
+          /* Direct property assignment — bypasses cascade entirely.
+             Do NOT use cssText+= (leading semicolon breaks parsing in Edge/Chrome). */
+          var trackEl = sec.querySelector('.wp-track');
+          var anim = 'wp-marquee 30s linear infinite';
+          trackEl.style.webkitAnimation = anim;
+          trackEl.style.animation       = anim;
+
+          return sec;
+        }
+
+        var injected = false;
+        function inject() {
+          if (injected || document.getElementById('we-partners-section')) { injected = true; return true; }
+          var games = document.querySelector('section[id="games"]') || document.querySelector('#games');
+          if (games && games.parentNode) {
+            games.parentNode.insertBefore(buildSection(), games);
+            injected = true;
+
+            /* Let the CSS animation run freely — no JS interference */
+            return true;
+          }
+          return false;
+        }
+
+        function start() {
+          if (!inject()) {
+            var attempts = 0;
+            var timer = setInterval(function () {
+              attempts++;
+              if (inject() || attempts > 40) clearInterval(timer);
+            }, 200);
+          }
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', function () { setTimeout(start, 400); });
+        } else {
+          setTimeout(start, 400);
+        }
+      })();
+    </script>
+  </body>
+</html>
